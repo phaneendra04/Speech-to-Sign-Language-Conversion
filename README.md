@@ -29,6 +29,7 @@ OpenCV / Animation modules
 
 Machine Learning concepts
 
-🎯 Objective
+
+Objective :
 
 To bridge the communication gap between hearing and speech-impaired communities by providing an automated voice-to-sign translation system.
